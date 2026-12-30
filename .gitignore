@@ -79,3 +79,7 @@ nb-configuration.xml
 
 # ignore docker build files
 ?/
+
+# WhaleOps internal build outputs
+/artifacts/
+/.cache/

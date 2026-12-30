@@ -3,11 +3,14 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>org.yaml</groupId>
     <artifactId>snakeyaml</artifactId>
-    <version>2.0</version>
+    <version>11.32</version>
     <packaging>bundle</packaging>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.scm.id>bitbucket</project.scm.id>
+        <whaleops.upstream.version>1.32</whaleops.upstream.version>
+        <whaleops.upstream.commit>49e794037c6be07053ce930f71f9c31b09180920</whaleops.upstream.commit>
+        <whaleops.changes>version-only</whaleops.changes>
         <release.repo.url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</release.repo.url>
         <snapshot.repo.url>https://oss.sonatype.org/content/repositories/snapshots/</snapshot.repo.url>
         <maven.compiler.source>7</maven.compiler.source>
@@ -296,6 +299,12 @@
                             org.yaml.snakeyaml.*;version=${project.version}
                         </Export-Package>
                         <Automatic-Module-Name>org.yaml.snakeyaml</Automatic-Module-Name>
+                        <Implementation-Vendor>WhaleOps</Implementation-Vendor>
+                        <Implementation-Version>${project.version}</Implementation-Version>
+                        <Upstream-Name>SnakeYAML</Upstream-Name>
+                        <Upstream-Version>${whaleops.upstream.version}</Upstream-Version>
+                        <Upstream-Commit>${whaleops.upstream.commit}</Upstream-Commit>
+                        <WhaleOps-Changes>${whaleops.changes}</WhaleOps-Changes>
                     </instructions>
                 </configuration>
             </plugin>

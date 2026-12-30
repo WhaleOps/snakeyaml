@@ -1,0 +1,10 @@
+SnakeYAML
+Copyright (c) 2008, SnakeYAML
+
+This product is licensed to you under the Apache License, Version 2.0
+(the "License"). You may not use this product except in compliance with
+the License.
+
+WhaleOps repackaged the unmodified SnakeYAML 1.32 source under the
+internal version identifier 11.32. No source code changes are included.
+These internal builds are maintained by WhaleOps.
